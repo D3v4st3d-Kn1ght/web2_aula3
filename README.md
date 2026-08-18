@@ -1,6 +1,6 @@
 [Exercício 1](exercicio1.html)
 
-[Exercício 1 - parte 2](exe1.html)
+[Exercício 1 - parte 2](exe1.php)
 
 [Exercício 2](exercicio2.html)
 
